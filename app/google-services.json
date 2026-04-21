@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "433338348515",
+    "project_id": "fir-authapp-90b3b",
+    "storage_bucket": "fir-authapp-90b3b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:433338348515:android:a8e032954d4c6845baa6d6",
+        "android_client_info": {
+          "package_name": "com.example.firebaseauthapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCfx5wz5OrZrQTDecPwQCXQuN4ktDY7648"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
